@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-31T16:16:33.960Z",
+  "lastUpdated": "2026-12-31T21:55:33.979Z",
   "summary": {
-    "lastUpdated": "2026-12-31T16:16:33.960Z",
+    "lastUpdated": "2026-12-31T21:55:33.979Z",
     "overallStatus": "operational",
     "total": 5,
     "upCount": 5,
     "downCount": 0,
     "degradedCount": 0,
-    "avgLatencyMs": 64
+    "avgLatencyMs": 53
   },
   "sites": [
     {
@@ -18,9 +18,9 @@
       "enabled": true,
       "expectedStatus": 200,
       "current": {
-        "timestamp": "2026-12-31T16:16:33.747Z",
+        "timestamp": "2026-12-31T21:55:33.836Z",
         "statusCode": 200,
-        "responseTimeMs": 109,
+        "responseTimeMs": 126,
         "status": "up",
         "error": null
       },
@@ -29,13 +29,6 @@
       "uptime30d": 100,
       "avgResponseTimeMs": 152,
       "history": [
-        {
-          "timestamp": "2026-12-04T22:56:07.944Z",
-          "statusCode": 200,
-          "responseTimeMs": 135,
-          "status": "up",
-          "error": null
-        },
         {
           "timestamp": "2026-12-05T04:03:04.369Z",
           "statusCode": 200,
@@ -658,6 +651,13 @@
           "responseTimeMs": 109,
           "status": "up",
           "error": null
+        },
+        {
+          "timestamp": "2026-12-31T21:55:33.836Z",
+          "statusCode": 200,
+          "responseTimeMs": 126,
+          "status": "up",
+          "error": null
         }
       ]
     },
@@ -669,24 +669,17 @@
       "enabled": true,
       "expectedStatus": 200,
       "current": {
-        "timestamp": "2026-12-31T16:16:33.784Z",
+        "timestamp": "2026-12-31T21:55:33.862Z",
         "statusCode": 200,
-        "responseTimeMs": 37,
+        "responseTimeMs": 26,
         "status": "up",
         "error": null
       },
-      "uptime24h": 92.2,
-      "uptime7d": 92.2,
-      "uptime30d": 92.2,
+      "uptime24h": 93.3,
+      "uptime7d": 93.3,
+      "uptime30d": 93.3,
       "avgResponseTimeMs": 83,
       "history": [
-        {
-          "timestamp": "2026-12-04T22:56:07.962Z",
-          "statusCode": 403,
-          "responseTimeMs": 18,
-          "status": "down",
-          "error": "Received HTTP status code 403 (expected 200)"
-        },
         {
           "timestamp": "2026-12-05T04:03:04.482Z",
           "statusCode": 200,
@@ -1309,6 +1302,13 @@
           "responseTimeMs": 37,
           "status": "up",
           "error": null
+        },
+        {
+          "timestamp": "2026-12-31T21:55:33.862Z",
+          "statusCode": 200,
+          "responseTimeMs": 26,
+          "status": "up",
+          "error": null
         }
       ]
     },
@@ -1320,9 +1320,9 @@
       "enabled": true,
       "expectedStatus": 200,
       "current": {
-        "timestamp": "2026-12-31T16:16:33.866Z",
+        "timestamp": "2026-12-31T21:55:33.918Z",
         "statusCode": 200,
-        "responseTimeMs": 82,
+        "responseTimeMs": 55,
         "status": "up",
         "error": null
       },
@@ -1331,13 +1331,6 @@
       "uptime30d": 100,
       "avgResponseTimeMs": 103,
       "history": [
-        {
-          "timestamp": "2026-12-04T22:56:08.031Z",
-          "statusCode": 200,
-          "responseTimeMs": 69,
-          "status": "up",
-          "error": null
-        },
         {
           "timestamp": "2026-12-05T04:03:04.593Z",
           "statusCode": 200,
@@ -1960,6 +1953,13 @@
           "responseTimeMs": 82,
           "status": "up",
           "error": null
+        },
+        {
+          "timestamp": "2026-12-31T21:55:33.918Z",
+          "statusCode": 200,
+          "responseTimeMs": 55,
+          "status": "up",
+          "error": null
         }
       ]
     },
@@ -1971,9 +1971,9 @@
       "enabled": true,
       "expectedStatus": 200,
       "current": {
-        "timestamp": "2026-12-31T16:16:33.900Z",
+        "timestamp": "2026-12-31T21:55:33.943Z",
         "statusCode": 200,
-        "responseTimeMs": 33,
+        "responseTimeMs": 24,
         "status": "up",
         "error": null
       },
@@ -1982,13 +1982,6 @@
       "uptime30d": 100,
       "avgResponseTimeMs": 93,
       "history": [
-        {
-          "timestamp": "2026-12-04T22:56:08.045Z",
-          "statusCode": 200,
-          "responseTimeMs": 13,
-          "status": "up",
-          "error": null
-        },
         {
           "timestamp": "2026-12-05T04:03:04.698Z",
           "statusCode": 200,
@@ -2611,6 +2604,13 @@
           "responseTimeMs": 33,
           "status": "up",
           "error": null
+        },
+        {
+          "timestamp": "2026-12-31T21:55:33.943Z",
+          "statusCode": 200,
+          "responseTimeMs": 24,
+          "status": "up",
+          "error": null
         }
       ]
     },
@@ -2622,9 +2622,9 @@
       "enabled": true,
       "expectedStatus": 200,
       "current": {
-        "timestamp": "2026-12-31T16:16:33.960Z",
+        "timestamp": "2026-12-31T21:55:33.979Z",
         "statusCode": 200,
-        "responseTimeMs": 59,
+        "responseTimeMs": 36,
         "status": "up",
         "error": null
       },
@@ -2633,13 +2633,6 @@
       "uptime30d": 100,
       "avgResponseTimeMs": 148,
       "history": [
-        {
-          "timestamp": "2026-12-04T22:56:08.054Z",
-          "statusCode": 200,
-          "responseTimeMs": 9,
-          "status": "up",
-          "error": null
-        },
         {
           "timestamp": "2026-12-05T04:03:04.872Z",
           "statusCode": 200,
@@ -3260,6 +3253,13 @@
           "timestamp": "2026-12-31T16:16:33.960Z",
           "statusCode": 200,
           "responseTimeMs": 59,
+          "status": "up",
+          "error": null
+        },
+        {
+          "timestamp": "2026-12-31T21:55:33.979Z",
+          "statusCode": 200,
+          "responseTimeMs": 36,
           "status": "up",
           "error": null
         }
